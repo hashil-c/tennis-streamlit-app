@@ -5471,15 +5471,53 @@
             "AKS": 1062.605291580641,
             "HIT": 998.8904730428909,
             "HAN": 744.5153139234651
+        },
+        {
+            "game_number": 288,
+            "date": "2026-12-02",
+            "DEE": 927.868769764241,
+            "SAH": 1231.7358183326264,
+            "HAS": 1152.513889410127,
+            "ANJ": 955.8854561330794,
+            "ASH": 945.7479313003188,
+            "JIM": 974.8969454376762,
+            "EST": 892.2616675101497,
+            "MIS": 1329.9207723881652,
+            "BHA": 930.150611280433,
+            "SON": 915.5715573432473,
+            "DIV": 949.7939689993848,
+            "DER": 959.6642813130454,
+            "AKS": 1062.605291580641,
+            "HIT": 1026.8677252833972,
+            "HAN": 744.5153139234651
+        },
+        {
+            "game_number": 289,
+            "date": "2026-12-10",
+            "DEE": 927.868769764241,
+            "SAH": 1231.7358183326264,
+            "HAS": 1167.8482238731585,
+            "ANJ": 955.8854561330794,
+            "ASH": 945.7479313003188,
+            "JIM": 974.8969454376762,
+            "EST": 892.2616675101497,
+            "MIS": 1329.9207723881652,
+            "BHA": 930.150611280433,
+            "SON": 915.5715573432473,
+            "DIV": 949.7939689993848,
+            "DER": 959.6642813130454,
+            "AKS": 1062.605291580641,
+            "HIT": 1011.5333908203655,
+            "HAN": 744.5153139234651
         }
     ],
     "singles_latest_table": [
         {
             "game_number": 0,
-            "date": "2026-11-24",
+            "date": "2026-12-10",
             "DEE": 867.098309560406,
             "SAH": 1195.7810399506236,
-            "HAS": 1140.9670004326158,
+            "HAS": 1128.2019771901794,
             "ANJ": 992.6391147125202,
             "ASH": 965.9196941127074,
             "JIM": 1036.5853300655233,
@@ -5490,7 +5528,7 @@
             "DIV": 940.3692365915152,
             "DER": 962.6269044485439,
             "AKS": 1016.7825678372676,
-            "HIT": 959.0294984619785,
+            "HIT": 971.7945217044148,
             "HAN": 790.426152667878
         }
     ],
@@ -5522,7 +5560,7 @@
             "0.5": 988.8608655231618,
             "0.75": 968.4848958062112,
             "1": 948.1089260892605,
-            "inf": 566.3275987611323
+            "inf": 562.0379209259847
         },
         "SAH": {
             "0": 1025.3781335714218,
@@ -5530,15 +5568,15 @@
             "0.5": 1144.3985456220762,
             "0.75": 1203.9087516474033,
             "1": 1263.4189576727306,
-            "inf": 1368.1569202773064
+            "inf": 1371.3307979319904
         },
         "HAS": {
-            "0": 967.3069359319629,
-            "0.25": 1010.574574355823,
-            "0.5": 1053.842212779683,
-            "0.75": 1097.109851203543,
-            "1": 1140.377489627403,
-            "inf": 1140.377489627403
+            "0": 966.9573208677801,
+            "0.25": 1010.8906131435199,
+            "0.5": 1054.8239054192595,
+            "0.75": 1098.7571976949991,
+            "1": 1142.690489970739,
+            "inf": 1142.690489970739
         },
         "ANJ": {
             "0": 888.1438777802753,
@@ -5546,7 +5584,7 @@
             "0.5": 889.8870366987559,
             "0.75": 890.7586161579962,
             "1": 891.6301956172365,
-            "inf": 899.5536452466939
+            "inf": 899.6592912417534
         },
         "ASH": {
             "0": 1016.8297605855328,
@@ -5554,7 +5592,7 @@
             "0.5": 979.5299557393469,
             "0.75": 960.8800533162538,
             "1": 942.2301508931608,
-            "inf": -134.13564609677655
+            "inf": -144.79273319568665
         },
         "JIM": {
             "0": 1028.1539212734888,
@@ -5562,7 +5600,7 @@
             "0.5": 1012.5327633718357,
             "0.75": 1004.7221844210092,
             "1": 996.9116054701826,
-            "inf": 546.1296203081946
+            "inf": 541.6664323362937
         },
         "EST": {
             "0": 966.6828856273697,
@@ -5570,7 +5608,7 @@
             "0.5": 927.5447314788821,
             "0.75": 907.9756544046384,
             "1": 888.4065773303946,
-            "inf": -911.9485135000331
+            "inf": -929.3432486771386
         },
         "MIS": {
             "0": 1100.0823567489665,
@@ -5578,7 +5616,7 @@
             "0.5": 1283.2650197254707,
             "0.75": 1374.856351213723,
             "1": 1466.447682701975,
-            "inf": 1915.9061753659753
+            "inf": 1923.460099612429
         },
         "BHA": {
             "0": 1043.636729435242,
@@ -5586,7 +5624,7 @@
             "0.5": 990.2146708205366,
             "0.75": 963.5036415131841,
             "1": 936.7926122058315,
-            "inf": 671.4056113456828
+            "inf": 667.9590269189276
         },
         "SON": {
             "0": 1024.2549550318288,
@@ -5594,7 +5632,7 @@
             "0.5": 983.1503319414403,
             "0.75": 962.5980203962459,
             "1": 942.0457088510517,
-            "inf": -1195.3946918491522
+            "inf": -1215.9470033943464
         },
         "DIV": {
             "0": 1000.965740201475,
@@ -5602,7 +5640,7 @@
             "0.5": 958.9763262029553,
             "0.75": 937.9816192036955,
             "1": 916.9869122044356,
-            "inf": -1266.4626157185899
+            "inf": -1287.4573227178498
         },
         "DER": {
             "0": 965.9052675487815,
@@ -5610,7 +5648,7 @@
             "0.5": 949.3241956243247,
             "0.75": 941.0336596620964,
             "1": 932.743123699868,
-            "inf": 654.469481837246
+            "inf": 651.5858171547318
         },
         "AKS": {
             "0": 918.5608355735101,
@@ -5618,15 +5656,15 @@
             "0.5": 999.5568426877412,
             "0.75": 1040.0548462448567,
             "1": 1080.5528498019723,
-            "inf": 1511.61634529127
+            "inf": 1517.1076000108787
         },
         "HIT": {
-            "0": 929.8728994426397,
-            "0.25": 938.7977670088405,
-            "0.5": 947.7226345750413,
-            "0.75": 956.6475021412421,
-            "1": 965.5723697074429,
-            "inf": 1054.2452474619542
+            "0": 926.7814043379676,
+            "0.25": 938.4111253458565,
+            "0.5": 950.0408463537452,
+            "0.75": 961.6705673616341,
+            "1": 973.3002883695228,
+            "inf": 1085.2363530704527
         },
         "HAN": {
             "0": 941.2635841168747,
@@ -5634,7 +5672,7 @@
             "0.5": 820.6822431005899,
             "0.75": 760.3915725924475,
             "1": 700.1009020843051,
-            "inf": -5570.128830762504
+            "inf": -5630.419501270646
         }
     },
     "trends": {
@@ -5643,7 +5681,7 @@
             "Estimated Starting Elo": 1029.61,
             "Improvement (Last 10 Games)": -2.07,
             "Modelled Current Elo": 948.11,
-            "Modelled Equalised Elo": 566.33,
+            "Modelled Equalised Elo": 562.04,
             "Consistency": 0.4,
             "Improvement (Overall) Rank": 9,
             "Improvement (Last 10 Games) Rank": 6,
@@ -5657,22 +5695,22 @@
             "Estimated Starting Elo": 1025.38,
             "Improvement (Last 10 Games)": 0.43,
             "Modelled Current Elo": 1263.42,
-            "Modelled Equalised Elo": 1368.16,
+            "Modelled Equalised Elo": 1371.33,
             "Consistency": 0.74,
             "Improvement (Overall) Rank": 3,
-            "Improvement (Last 10 Games) Rank": 4,
+            "Improvement (Last 10 Games) Rank": 5,
             "Estimated Starting Elo Rank": 5,
             "Modelled Current Elo Rank": 2,
             "Modelled Equalised Elo Rank": 3,
             "Consistency Rank": 3
         },
         "HAS": {
-            "Improvement (Overall)": 0.8,
-            "Estimated Starting Elo": 967.31,
-            "Improvement (Last 10 Games)": 8.45,
-            "Modelled Current Elo": 1140.38,
-            "Modelled Equalised Elo": 1140.38,
-            "Consistency": 0.41,
+            "Improvement (Overall)": 0.81,
+            "Estimated Starting Elo": 966.96,
+            "Improvement (Last 10 Games)": 9.82,
+            "Modelled Current Elo": 1142.69,
+            "Modelled Equalised Elo": 1142.69,
+            "Consistency": 0.42,
             "Improvement (Overall) Rank": 4,
             "Improvement (Last 10 Games) Rank": 1,
             "Estimated Starting Elo Rank": 9,
@@ -5685,7 +5723,7 @@
             "Estimated Starting Elo": 888.14,
             "Improvement (Last 10 Games)": -2.71,
             "Modelled Current Elo": 891.63,
-            "Modelled Equalised Elo": 899.55,
+            "Modelled Equalised Elo": 899.66,
             "Consistency": 0.0,
             "Improvement (Overall) Rank": 6,
             "Improvement (Last 10 Games) Rank": 7,
@@ -5699,7 +5737,7 @@
             "Estimated Starting Elo": 1016.83,
             "Improvement (Last 10 Games)": -4.67,
             "Modelled Current Elo": 942.23,
-            "Modelled Equalised Elo": -134.14,
+            "Modelled Equalised Elo": -144.79,
             "Consistency": 0.68,
             "Improvement (Overall) Rank": 11,
             "Improvement (Last 10 Games) Rank": 9,
@@ -5713,7 +5751,7 @@
             "Estimated Starting Elo": 1028.15,
             "Improvement (Last 10 Games)": -7.92,
             "Modelled Current Elo": 996.91,
-            "Modelled Equalised Elo": 546.13,
+            "Modelled Equalised Elo": 541.67,
             "Consistency": 0.14,
             "Improvement (Overall) Rank": 10,
             "Improvement (Last 10 Games) Rank": 11,
@@ -5727,7 +5765,7 @@
             "Estimated Starting Elo": 966.68,
             "Improvement (Last 10 Games)": -8.7,
             "Modelled Current Elo": 888.41,
-            "Modelled Equalised Elo": -911.95,
+            "Modelled Equalised Elo": -929.34,
             "Consistency": 0.62,
             "Improvement (Overall) Rank": 12,
             "Improvement (Last 10 Games) Rank": 12,
@@ -5741,7 +5779,7 @@
             "Estimated Starting Elo": 1100.08,
             "Improvement (Last 10 Games)": -6.02,
             "Modelled Current Elo": 1466.45,
-            "Modelled Equalised Elo": 1915.91,
+            "Modelled Equalised Elo": 1923.46,
             "Consistency": 0.84,
             "Improvement (Overall) Rank": 1,
             "Improvement (Last 10 Games) Rank": 10,
@@ -5755,7 +5793,7 @@
             "Estimated Starting Elo": 1043.64,
             "Improvement (Last 10 Games)": -3.19,
             "Modelled Current Elo": 936.79,
-            "Modelled Equalised Elo": 671.41,
+            "Modelled Equalised Elo": 667.96,
             "Consistency": 0.28,
             "Improvement (Overall) Rank": 8,
             "Improvement (Last 10 Games) Rank": 8,
@@ -5769,7 +5807,7 @@
             "Estimated Starting Elo": 1024.25,
             "Improvement (Last 10 Games)": -10.28,
             "Modelled Current Elo": 942.05,
-            "Modelled Equalised Elo": -1195.39,
+            "Modelled Equalised Elo": -1215.95,
             "Consistency": 0.57,
             "Improvement (Overall) Rank": 13,
             "Improvement (Last 10 Games) Rank": 13,
@@ -5783,7 +5821,7 @@
             "Estimated Starting Elo": 1000.97,
             "Improvement (Last 10 Games)": -10.5,
             "Modelled Current Elo": 916.99,
-            "Modelled Equalised Elo": -1266.46,
+            "Modelled Equalised Elo": -1287.46,
             "Consistency": 0.69,
             "Improvement (Overall) Rank": 14,
             "Improvement (Last 10 Games) Rank": 14,
@@ -5797,7 +5835,7 @@
             "Estimated Starting Elo": 965.91,
             "Improvement (Last 10 Games)": 5.55,
             "Modelled Current Elo": 932.74,
-            "Modelled Equalised Elo": 654.47,
+            "Modelled Equalised Elo": 651.59,
             "Consistency": 0.12,
             "Improvement (Overall) Rank": 7,
             "Improvement (Last 10 Games) Rank": 2,
@@ -5811,24 +5849,24 @@
             "Estimated Starting Elo": 918.56,
             "Improvement (Last 10 Games)": 2.91,
             "Modelled Current Elo": 1080.55,
-            "Modelled Equalised Elo": 1511.62,
+            "Modelled Equalised Elo": 1517.11,
             "Consistency": 0.65,
             "Improvement (Overall) Rank": 2,
-            "Improvement (Last 10 Games) Rank": 3,
+            "Improvement (Last 10 Games) Rank": 4,
             "Estimated Starting Elo Rank": 14,
             "Modelled Current Elo Rank": 4,
             "Modelled Equalised Elo Rank": 2,
             "Consistency Rank": 6
         },
         "HIT": {
-            "Improvement (Overall)": 0.58,
-            "Estimated Starting Elo": 929.87,
-            "Improvement (Last 10 Games)": -0.33,
-            "Modelled Current Elo": 965.57,
-            "Modelled Equalised Elo": 1054.25,
-            "Consistency": 0.05,
+            "Improvement (Overall)": 0.73,
+            "Estimated Starting Elo": 926.78,
+            "Improvement (Last 10 Games)": 2.99,
+            "Modelled Current Elo": 973.3,
+            "Modelled Equalised Elo": 1085.24,
+            "Consistency": 0.08,
             "Improvement (Overall) Rank": 5,
-            "Improvement (Last 10 Games) Rank": 5,
+            "Improvement (Last 10 Games) Rank": 3,
             "Estimated Starting Elo Rank": 13,
             "Modelled Current Elo Rank": 6,
             "Modelled Equalised Elo Rank": 5,
@@ -5839,7 +5877,7 @@
             "Estimated Starting Elo": 941.26,
             "Improvement (Last 10 Games)": -30.15,
             "Modelled Current Elo": 700.1,
-            "Modelled Equalised Elo": -5570.13,
+            "Modelled Equalised Elo": -5630.42,
             "Consistency": 0.85,
             "Improvement (Overall) Rank": 15,
             "Improvement (Last 10 Games) Rank": 15,
@@ -11586,12 +11624,50 @@
             "team_2_score_pct": 66.67,
             "elo_change": 13.48185352654243,
             "required_games": 4
+        },
+        {
+            "date": "2026-12-02",
+            "team_1": [
+                "HAS"
+            ],
+            "team_2": [
+                "HIT"
+            ],
+            "team_1_score": 6,
+            "team_2_score": 4,
+            "team_1_exp_score_pct": 73.99,
+            "team_2_exp_score_pct": 26.01,
+            "team_1_elo": 1180.4911416506334,
+            "team_2_elo": 998.8904730428909,
+            "team_1_score_pct": 60.0,
+            "team_2_score_pct": 40.0,
+            "elo_change": 27.977252240506424,
+            "required_games": 4
+        },
+        {
+            "date": "2026-12-10",
+            "team_1": [
+                "HAS"
+            ],
+            "team_2": [
+                "HIT"
+            ],
+            "team_1_score": 6,
+            "team_2_score": 2,
+            "team_1_exp_score_pct": 67.33,
+            "team_2_exp_score_pct": 32.67,
+            "team_1_elo": 1152.513889410127,
+            "team_2_elo": 1026.8677252833972,
+            "team_1_score_pct": 75.0,
+            "team_2_score_pct": 25.0,
+            "elo_change": 15.334334463031718,
+            "required_games": 4
         }
     ],
     "average_expected_score": {
         "AKS": {
             "expected_win_pct_last_10": 39.5,
-            "rank": 15
+            "rank": 14
         },
         "ANJ": {
             "expected_win_pct_last_10": 44.4,
@@ -11603,7 +11679,7 @@
         },
         "BHA": {
             "expected_win_pct_last_10": 39.7,
-            "rank": 14
+            "rank": 13
         },
         "DEE": {
             "expected_win_pct_last_10": 48.5,
@@ -11630,8 +11706,8 @@
             "rank": 4
         },
         "HIT": {
-            "expected_win_pct_last_10": 40.8,
-            "rank": 13
+            "expected_win_pct_last_10": 37.2,
+            "rank": 15
         },
         "JIM": {
             "expected_win_pct_last_10": 51.6,
@@ -11975,7 +12051,7 @@
                     "30 - >40": 271.40968016745035,
                     "40 - >50": 619.5650453381438,
                     "50 - >60": 400.4138833389014,
-                    "60 - >70": 364.632694672825,
+                    "60 - >70": 379.9670291358567,
                     "70 - >80": 208.28105213450283,
                     "80 - >90": 22.302511377270534,
                     "90 - >100": 0.0
@@ -11988,7 +12064,7 @@
                     "40 - >50": -342.482035095448,
                     "50 - >60": -286.19521082904134,
                     "60 - >70": -413.1570657922762,
-                    "70 - >80": -338.3687762215419,
+                    "70 - >80": -366.3460284620483,
                     "80 - >90": -161.31335963286858,
                     "90 - >100": 0.0
                 }
@@ -11997,7 +12073,7 @@
                 "Longshot": 44.1,
                 "Likely Loss": 59.9,
                 "Fair": 391.3,
-                "Likely Win": -178.6,
+                "Likely Win": -191.3,
                 "Walkover": -139.0
             }
         },
@@ -12006,7 +12082,7 @@
                 "gained": {
                     "0 - >10": 0.0,
                     "10 - >20": 112.49851044812046,
-                    "20 - >30": 307.83966661698315,
+                    "20 - >30": 335.8169188574896,
                     "30 - >40": 146.24793675317818,
                     "40 - >50": 94.8694072911034,
                     "50 - >60": 24.53460999664162,
@@ -12019,7 +12095,7 @@
                     "0 - >10": 0.0,
                     "10 - >20": -46.97660255718226,
                     "20 - >30": -71.90849369700157,
-                    "30 - >40": -208.02277419479057,
+                    "30 - >40": -223.3571086578223,
                     "40 - >50": -166.4802646309322,
                     "50 - >60": -201.09981082755183,
                     "60 - >70": -21.00529005035181,
@@ -12030,7 +12106,7 @@
             },
             "points_per_category": {
                 "Longshot": 65.5,
-                "Likely Loss": 174.2,
+                "Likely Loss": 186.8,
                 "Fair": -248.2,
                 "Likely Win": -21.0,
                 "Walkover": 0.0
@@ -12180,7 +12256,7 @@
     "fair_latest_table": null,
     "player_stats": {
         "DEE": {
-            "Match Participation %": 13.194444444444445,
+            "Match Participation %": 13.10344827586207,
             "Highest Elo": 1057.2866014546248,
             "Lowest Elo": 926.537225446236,
             "Best Points Change": 80.75445645407171,
@@ -12192,7 +12268,7 @@
             "Standard Deviation": 37.500257950832555
         },
         "SAH": {
-            "Match Participation %": 52.083333333333336,
+            "Match Participation %": 51.724137931034484,
             "Highest Elo": 1304.4830343991962,
             "Lowest Elo": 990.7535222181316,
             "Best Points Change": 85.9247485767462,
@@ -12204,19 +12280,19 @@
             "Standard Deviation": 80.41165556991044
         },
         "HAS": {
-            "Match Participation %": 75.0,
+            "Match Participation %": 75.17241379310344,
             "Highest Elo": 1255.9778498528017,
             "Lowest Elo": 869.3855182587735,
             "Best Points Change": 78.94185377238841,
             "Worst Points Change": -90.25826627186098,
-            "Total Points Lost": -1989.5792175147235,
-            "Total Points Gained": 2170.0703591653573,
-            "No. Games w Elo Gain": 110,
-            "No. Games w Elo Loss": 105,
-            "Standard Deviation": 78.52516593834699
+            "Total Points Lost": -2017.55646975523,
+            "Total Points Gained": 2185.404693628389,
+            "No. Games w Elo Gain": 111,
+            "No. Games w Elo Loss": 106,
+            "Standard Deviation": 78.8286513285841
         },
         "ANJ": {
-            "Match Participation %": 22.916666666666664,
+            "Match Participation %": 22.758620689655174,
             "Highest Elo": 1024.8312262123081,
             "Lowest Elo": 741.458624911777,
             "Best Points Change": 129.15606042292245,
@@ -12228,7 +12304,7 @@
             "Standard Deviation": 85.28828179377754
         },
         "ASH": {
-            "Match Participation %": 4.861111111111112,
+            "Match Participation %": 4.827586206896552,
             "Highest Elo": 1027.0814565603596,
             "Lowest Elo": 945.7479313003188,
             "Best Points Change": 29.266714139401074,
@@ -12240,7 +12316,7 @@
             "Standard Deviation": 26.97241824893071
         },
         "JIM": {
-            "Match Participation %": 4.861111111111112,
+            "Match Participation %": 4.827586206896552,
             "Highest Elo": 1056.6193120730863,
             "Lowest Elo": 974.8969454376762,
             "Best Points Change": 51.929621568385755,
@@ -12252,7 +12328,7 @@
             "Standard Deviation": 25.29665578454099
         },
         "EST": {
-            "Match Participation %": 3.125,
+            "Match Participation %": 3.103448275862069,
             "Highest Elo": 1000.0,
             "Lowest Elo": 892.2616675101497,
             "Best Points Change": 27.128988269749357,
@@ -12264,7 +12340,7 @@
             "Standard Deviation": 30.238478910513916
         },
         "MIS": {
-            "Match Participation %": 33.68055555555556,
+            "Match Participation %": 33.44827586206897,
             "Highest Elo": 1436.7390447797663,
             "Lowest Elo": 1000.0,
             "Best Points Change": 66.46786155070481,
@@ -12276,7 +12352,7 @@
             "Standard Deviation": 116.16618751285789
         },
         "BHA": {
-            "Match Participation %": 21.52777777777778,
+            "Match Participation %": 21.379310344827587,
             "Highest Elo": 1105.3344334263045,
             "Lowest Elo": 881.0132091230436,
             "Best Points Change": 28.229248393072908,
@@ -12288,7 +12364,7 @@
             "Standard Deviation": 58.40088550122386
         },
         "SON": {
-            "Match Participation %": 2.7777777777777777,
+            "Match Participation %": 2.7586206896551726,
             "Highest Elo": 1019.5051529892561,
             "Lowest Elo": 915.5715573432473,
             "Best Points Change": 18.399671609491634,
@@ -12300,7 +12376,7 @@
             "Standard Deviation": 33.47956483693863
         },
         "DIV": {
-            "Match Participation %": 2.7777777777777777,
+            "Match Participation %": 2.7586206896551726,
             "Highest Elo": 1000.0,
             "Lowest Elo": 916.1597190630646,
             "Best Points Change": 24.71335068247174,
@@ -12312,7 +12388,7 @@
             "Standard Deviation": 30.879689550285402
         },
         "DER": {
-            "Match Participation %": 7.986111111111111,
+            "Match Participation %": 7.931034482758621,
             "Highest Elo": 1009.5005176158055,
             "Lowest Elo": 907.7756525257267,
             "Best Points Change": 28.229248393072908,
@@ -12324,7 +12400,7 @@
             "Standard Deviation": 28.031192198132647
         },
         "AKS": {
-            "Match Participation %": 20.48611111111111,
+            "Match Participation %": 20.344827586206897,
             "Highest Elo": 1153.0536545092389,
             "Lowest Elo": 892.3626342812803,
             "Best Points Change": 63.081059750447366,
@@ -12336,19 +12412,19 @@
             "Standard Deviation": 58.452183016026304
         },
         "HIT": {
-            "Match Participation %": 21.52777777777778,
+            "Match Participation %": 22.06896551724138,
             "Highest Elo": 1027.8588031151476,
             "Lowest Elo": 839.3865476982403,
             "Best Points Change": 90.25826627186098,
             "Worst Points Change": -68.45092201317107,
-            "Total Points Lost": -687.0996580631358,
-            "Total Points Gained": 685.9901311060268,
-            "No. Games w Elo Gain": 31,
-            "No. Games w Elo Loss": 30,
-            "Standard Deviation": 46.94114933882535
+            "Total Points Lost": -702.4339925261676,
+            "Total Points Gained": 713.9673833465331,
+            "No. Games w Elo Gain": 32,
+            "No. Games w Elo Loss": 31,
+            "Standard Deviation": 47.89341724855978
         },
         "HAN": {
-            "Match Participation %": 2.7777777777777777,
+            "Match Participation %": 2.7586206896551726,
             "Highest Elo": 1000.0,
             "Lowest Elo": 744.5153139234651,
             "Best Points Change": 0.0,
@@ -12528,7 +12604,7 @@
             },
             "HIT": {
                 "teammate": 8,
-                "opponent": 47
+                "opponent": 49
             },
             "HAN": {
                 "teammate": 1,
@@ -13126,7 +13202,7 @@
             },
             "HAS": {
                 "teammate": 8,
-                "opponent": 47
+                "opponent": 49
             },
             "ANJ": {
                 "teammate": 0,

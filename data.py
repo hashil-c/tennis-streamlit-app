@@ -319,4 +319,6 @@ games = [
     Game(datetime.datetime(2026, 11, 5), [HAS], 4, 6, [MIS]),
     Game(datetime.datetime(2026, 11, 13), [HAS], 6, 2, [HIT]),
     Game(datetime.datetime(2026, 11, 24), [HAS], 3, 6, [MIS]),
+    Game(datetime.datetime(2026, 12, 2), [HAS], 6, 4, [HIT]),
+    Game(datetime.datetime(2026, 12, 10), [HAS], 6, 2, [HIT]),
 ]
